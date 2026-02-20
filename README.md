@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Shopping System (Core Java)
+# 🛒 E-Commerce Shopping System (Java)
 
 ## 📌 Overview
 
